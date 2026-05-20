@@ -1,2 +1,4 @@
-1. Adicionado a estutura do projeto
-2. Adicionar o Hello World
+1. Cria README
+2. Adicionado a estutura do projeto
+3. Adicionar o Hello World
+4. Muda a cor do background e do texto
